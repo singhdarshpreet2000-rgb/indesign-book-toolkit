@@ -1,0 +1,36 @@
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Toolkit runtime directories
+output/
+input/
+work/*
+!work/.keep
+
+# Book manuscripts, InDesign binaries, and exports
+*.indd
+*.idml
+*.indb
+*.indl
+*.idlk
+*.docx
+*.doc
+*.pdf
+
+# Book-specific data folders
+Ichthyodiversity/
+green manu/
+new_mcq_normal_book_data/
+plantation book/
+practal eng book/

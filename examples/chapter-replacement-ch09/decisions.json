@@ -1,0 +1,15 @@
+{
+ "lists": {"1": "numbered", "2": "letter"},
+ "blocks": {
+  "45": {"style": "Body left", "bold": true, "why": "short lead-in title for the A-F variety list; book has no Subhead-3, so bold run-in line"},
+  "65": {"action": "split", "sep": "(?<=where:)|\\u2022\\s*|(?<=oleic acid\\.)",
+         "styles": ["Body left", "Indent", "Indent", "Indent", "Indent"],
+         "why": "Word merged a lead-in + 4 parallel conditions into one paragraph; split into lead-in + bullets (old InDesign version split it the same way)"}
+ },
+ "queries": [
+  "Word block 6 ('Enhanced characteristics: ...') was a bullet in the previous InDesign version; the new Word file has it as a normal paragraph. Kept as normal paragraph.",
+  "Figure 9.5: the Word paragraph contains TWO images (rice-landrace infographic + schematic) under one caption. Both placed above the Figure 9.5 caption. Author: should the infographic be its own figure?",
+  "Table 9.2, column 'Sr. No.': the numbers read 1, 2, 3, 3, 5 ... (4 is missing / 3 repeated). Left as supplied; author to confirm.",
+  "Typo kept as supplied: 'derieved' (9.3.4 Oilseeds, soybean paragraph)."
+ ]
+}

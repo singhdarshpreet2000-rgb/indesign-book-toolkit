@@ -1,0 +1,52 @@
+Ch1 text identical to original chap-1.indd: PASS  (26859 words)
+Ch2 text == Word text after logged changes: PASS  (9449 words)
+Ch3 text == Word text after logged changes: PASS  (18077 words)
+Ch4 text == Word text after logged changes: PASS  (9313 words)
+Ch5 text == Word text after logged changes: PASS  (9657 words)
+Ch6 text == Word text after logged changes: PASS  (9118 words)
+Ch7 text == Word text after logged changes: PASS  (8068 words)
+Ch8 text == Word text after logged changes: PASS  (8312 words)
+Ch9 text == Word text after logged changes: PASS  (27948 words)
+Ch10 text == Word text after logged changes: PASS  (18467 words)
+Ch11 text == Word text after logged changes: PASS  (8570 words)
+Ch12 text == Word text after logged changes: PASS  (27994 words)
+Ch13 text == Word text after logged changes: PASS  (17972 words)
+Ch14 text == Word text after logged changes: PASS  (8696 words)
+Ch15 text == Word text after logged changes: PASS  (18561 words)
+Ch16 text == Word text after logged changes: PASS  (8851 words)
+Ch17 text == Word text after logged changes: PASS  (11247 words)
+Ch18 text == Word text after logged changes: PASS  (29143 words)
+Ch19 text == Word text after logged changes: PASS  (9346 words)
+Ch20 text == Word text after logged changes: PASS  (18271 words)
+Ch21 text == Word text after logged changes: PASS  (18446 words)
+distinct characters: 170; routed to fallback fonts: Δαβγδκ⁺→★
+PASS every character has a glyph
+PASS main story not overset
+PASS CHAPTER - 1 opens on right-hand page 3 without running head
+PASS CHAPTER - 2 opens on right-hand page 79 without running head
+PASS CHAPTER - 3 opens on right-hand page 105 without running head
+PASS CHAPTER - 4 opens on right-hand page 157 without running head
+PASS CHAPTER - 5 opens on right-hand page 183 without running head
+PASS CHAPTER - 6 opens on right-hand page 209 without running head
+PASS CHAPTER - 7 opens on right-hand page 235 without running head
+PASS CHAPTER - 8 opens on right-hand page 259 without running head
+PASS CHAPTER - 9 opens on right-hand page 287 without running head
+PASS CHAPTER - 10 opens on right-hand page 367 without running head
+PASS CHAPTER - 11 opens on right-hand page 421 without running head
+PASS CHAPTER - 12 opens on right-hand page 447 without running head
+PASS CHAPTER - 13 opens on right-hand page 529 without running head
+PASS CHAPTER - 14 opens on right-hand page 579 without running head
+PASS CHAPTER - 15 opens on right-hand page 605 without running head
+PASS CHAPTER - 16 opens on right-hand page 653 without running head
+PASS CHAPTER - 17 opens on right-hand page 679 without running head
+PASS CHAPTER - 18 opens on right-hand page 709 without running head
+PASS CHAPTER - 19 opens on right-hand page 787 without running head
+PASS CHAPTER - 20 opens on right-hand page 813 without running head
+PASS CHAPTER - 21 opens on right-hand page 865 without running head
+PASS no running-head page without text ()
+PASS no empty body frames (0)
+INFO Nirmala in use: Nirmala UI Regular <- Nirmala_0.ttf; Nirmala UI Bold <- NIRMALAB.TTF
+FAIL all fonts available - missing: Bodoni MT Bold, Bodoni MT Regular, Agency FB Bold
+INFO pages=913 chapters=21
+RESULT FAIL (1)
+

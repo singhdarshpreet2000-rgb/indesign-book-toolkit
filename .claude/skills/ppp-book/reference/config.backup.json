@@ -1,0 +1,62 @@
+{
+ "job": "ppp",
+ "docx": "/Users/darshpreetsingh/Downloads/Principles_of_Plant_Physiology.docx",
+ "styleSource": "/Users/darshpreetsingh/workplace/indesign-book-toolkit/output/ch15-20/final/BIOLOGICAL CONTROL OF PESTS AND WEEDS 20x26 - Chapters 15-20.indd",
+ "workDir": "/Users/darshpreetsingh/workplace/indesign-book-toolkit/work/ppp",
+ "outDir": "/Users/darshpreetsingh/workplace/indesign-book-toolkit/output/ppp",
+ "book": "Principles of Plant Physiology",
+ "replaceHeaderText": "Biological Control of Pests and Weeds",
+ "preflightAllow": [
+  "Bodoni MT"
+ ],
+ "table": {
+  "zebra": true,
+  "styleName": "PPP Table",
+  "headerFill": "Black",
+  "headerTint": 100,
+  "headerTextColor": "Paper",
+  "landscapeMinCols": 5,
+  "zebraFirstBodyRow": false,
+  "spaceAfter": 4
+ },
+ "references": {
+  "removeNumbers": true,
+  "sort": true
+ },
+ "headings": {
+  "h1SpaceBefore": 10,
+  "h2SpaceBefore": 8,
+  "hangIndent": 18,
+  "hangIndentLong": 24
+ },
+ "figures": {
+  "placeAtFirstMention": true
+ },
+ "pageFill": {
+  "tryEarlier": false
+ },
+ "captions": {
+  "figureLabel": "Fig."
+ },
+ "patterns": {
+  "unitBannerTable": "^BLOCK",
+  "unitContents": "^In this unit$",
+  "equation": "^Ψ\\S*\\s*=",
+  "tocTitle": "^Unit (\\d+):\\s+(.+?)\\t\\d+\\s*$"
+ },
+ "text": {
+  "grepStyles": [
+   {
+    "name": "No break",
+    "noBreak": true,
+    "expr": "\\(\\x{03A8}[^)]{0,14}\\)|[\\x{2248}~<>\\x{2264}\\x{2265}]\\s?[\\x{2212}-]?\\d[\\d.,]*"
+   },
+   {
+    "name": "Subscript",
+    "subscript": true,
+    "expr": "(?<=\\x{03A8})[wspmg]"
+   }
+  ],
+  "chemFormulas": true
+ }
+}

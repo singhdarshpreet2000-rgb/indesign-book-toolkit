@@ -1,0 +1,18 @@
+{
+  "_about": "Settings for build_book.py. Copy to the toolkit root as mcq-book.json and edit per book. Paths are relative to the toolkit root. This is the 'First Year Vet MCQs - Hindi' book the toolkit was built on.",
+
+  "model_indd": "input/hindi/chap-1.indd",
+  "docx_dir": "input/hindi",
+  "first": 2,
+  "last": 21,
+
+  "fonts": ["input/hindi/fonts/Nirmala_0.ttf", "input/hindi/fonts/NirmalaS.ttf", "input/hindi/fonts/NIRMALAB.TTF"],
+  "glyph_fonts": ["input/hindi/fonts/Nirmala_0.ttf", "input/hindi/fonts/NIRMALAB.TTF"],
+
+  "out_name": "First Year Vet MCQs - Hindi",
+  "out_dir": "output/hindibook",
+  "work_dir": "work/hindi",
+
+  "ch1_running_head": "General Veterinary Anatomy",
+  "part_titles": {"9": "Veterinary Physiology", "13": "Livestock Production Management"}
+}

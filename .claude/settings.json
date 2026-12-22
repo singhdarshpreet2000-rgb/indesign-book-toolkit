@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python .claude/skills/indesign-chapter/scripts/:*)",
+      "Bash(python3 .claude/skills/indesign-chapter/scripts/:*)",
+      "Bash(python check_setup.py:*)",
+      "Bash(python3 check_setup.py:*)",
+      "Read(./work/**)",
+      "Read(./output/**)",
+      "Read(./examples/**)",
+      "Read(./.claude/**)"
+    ],
+    "deny": [
+      "Edit(./input/**)",
+      "Write(./input/**)"
+    ]
+  }
+}

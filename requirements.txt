@@ -1,0 +1,2 @@
+Pillow>=10      # contact sheets (contact_sheet.py)
+fonttools>=4.40 # glyph coverage check (check_glyphs.py)

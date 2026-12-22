@@ -1,0 +1,177 @@
+{
+ "_comment": "Generic defaults (look = style source; names = Biological Control Chapter 15). A job config (work/<job>/config.json) lists only what differs. Book-specific patterns and typography go in the job config.",
+ "job": "",
+ "docx": "/abs/path/book.docx",
+ "styleSource": "/abs/path/finished-book-or-chapter.indd",
+ "workDir": "/abs/path/work/<job>",
+ "outDir": "/abs/path/output/<job>",
+ "book": "Book title for the verso running head",
+ "replaceHeaderText": "Book title text that sits in the style source's master page (replaced by 'book')",
+ "fileWord": "Unit",
+ "bannerWord": "UNIT",
+ "titles": {},
+ "page": {
+  "width": 504,
+  "height": 720,
+  "top": 96,
+  "bottom": 72,
+  "inside": 72,
+  "outside": 72,
+  "startPage": 1,
+  "maxPages": 80
+ },
+ "styles": {
+  "body": "Body Text",
+  "list": "Indent",
+  "list2": "Indent-1",
+  "table": "Table",
+  "h1": "Subhead-1",
+  "h2": "Subhead-2",
+  "title": "Chapter head",
+  "number": "Chapter no",
+  "runningHeadVariable": "Running Header"
+ },
+ "bodyLeadingAuto": true,
+ "widowOrphanLines": 2,
+ "opener": {
+  "blankLine": true,
+  "banner": true,
+  "titleBreakOver": 32,
+  "bannerStroke": 1
+ },
+ "unitPage": {
+  "enabled": true,
+  "blankPageAfter": true,
+  "font": "Times New Roman",
+  "bannerFill": "Black",
+  "bannerTint": 100,
+  "bannerTitleSize": 22,
+  "boxFill": "Black",
+  "boxTint": 15,
+  "boxBar": 5,
+  "boxBarColor": "Black",
+  "gap": 8
+ },
+ "table": {
+  "width": 359,
+  "stroke": 0.75,
+  "strokeColor": "Black",
+  "insets": [
+   6,
+   4,
+   6,
+   4
+  ],
+  "headerBold": true,
+  "headerRepeat": true,
+  "spaceBefore": 4,
+  "spaceAfter": -4,
+  "firstRowHeaderIfBold": true,
+  "styleName": "Book Table",
+  "zebra": false,
+  "zebraFill": "Black",
+  "zebraTint": 15,
+  "zebraFirstBodyRow": true,
+  "headerFill": null,
+  "headerTint": 100,
+  "headerTextColor": "Paper",
+  "landscapeMinCols": null
+ },
+ "figures": {
+  "maxWidth": 360,
+  "minFrac": 0.85,
+  "ppiIfMissing": 300,
+  "placeAtFirstMention": true,
+  "trimWhite": {
+   "pad": 0.01,
+   "minMargin": 0.04
+  },
+  "maxWidthLandscape": null
+ },
+ "bullets": {
+  "char": 8226,
+  "char2": 8211,
+  "font": "Calibri",
+  "spaceAfter": 2
+ },
+ "captions": {
+  "size": "Table style",
+  "boldLabel": true,
+  "italic": false,
+  "figureLabel": null
+ },
+ "text": {
+  "boldRunInTerms": true,
+  "runInPattern": "^([^:—.;]{2,70}?)(:(?=\\s)|\\s—\\s)",
+  "runInMaxWords": 8,
+  "numberTab": true,
+  "unicodeScriptsToFormatting": true,
+  "grepStyles": [],
+  "chemFormulas": false,
+  "headingNumberTab": true,
+  "glyphCheckFonts": [
+   "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+   "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf",
+   "C:/Windows/Fonts/times.ttf",
+   "C:/Windows/Fonts/timesbd.ttf"
+  ],
+  "glyphFallbackFont": [
+   "Cambria Math",
+   "STIX Two Math",
+   "Apple Symbols",
+   "Segoe UI Symbol"
+  ]
+ },
+ "patterns": {
+  "unitBannerTable": "",
+  "unitNumber": "UNIT\\s+(\\d+)",
+  "unitContents": "",
+  "unitHeading": "",
+  "tocTitle": "^(?:Unit|Chapter)\\s+(\\d+):\\s+(.+?)\\t\\d+\\s*$",
+  "h1WordStyle": "^(Heading1|heading 1)$",
+  "h2WordStyle": "^(Heading2|Heading3|heading 2)$",
+  "typedBullet": "^[•●▪]\\s*\\t?",
+  "figureCaption": "^(Figure|Fig\\.|Chart)\\s*\\d+(\\.\\d+)?[.:]",
+  "tableCaption": "^Table\\s*\\d+(\\.\\d+)?[.:]",
+  "equation": "",
+  "reviewSection": "review questions|self-assessment|questions$",
+  "refsSection": "references|further reading|suggested reading",
+  "questionGroup": "^[A-Z]\\.\\s",
+  "numbered": "^(Q\\s?)?\\d+[.)]\\s",
+  "unitTailGap": 4
+ },
+ "preflightAllow": [],
+ "pageImages": true,
+ "pageFill": {
+  "enabled": true,
+  "targetPct": 90,
+  "minGainPct": 5,
+  "maxMoveParas": 6,
+  "tryLater": true,
+  "tryEarlier": false,
+  "tryShrink": true,
+  "lastPageMaxLines": 6,
+  "tableSqueeze": true,
+  "crossH1": true
+ },
+ "references": {
+  "removeNumbers": false,
+  "sort": false
+ },
+ "reviewGroups": {
+  "tab": true,
+  "spaceBefore": 0,
+  "spaceAfter": 3
+ },
+ "evenPageCount": true,
+ "headings": {
+  "h1SpaceBefore": null,
+  "h2SpaceBefore": null,
+  "hangIndent": null,
+  "hangIndentLong": null
+ },
+ "master": {
+  "clipToTrim": true,
+  "removeEmptyFrames": true
+ }
+}

@@ -1,0 +1,22 @@
+// lib.jsxinc - shared helpers for the in-book scripts (ES3, InDesign CS6+). #include "lib.jsxinc"
+// Every script gets args[0] = path of the JSON config. Only the document at cfg.work is ever modified.
+var CFG, DOCX, LOG = [];
+function readText(p){var f=File(p);f.encoding='UTF-8';if(!f.open('r'))throw Error('cannot read '+p);var s=f.read();f.close();return s;}
+function writeText(p,s){var f=File(p);f.encoding='UTF-8';f.lineFeed='Unix';if(!f.open('w'))throw Error('cannot write '+p);f.write(s);f.close();}
+function loadCfg(p){CFG=eval('('+readText(p)+')');app.scriptPreferences.measurementUnit=MeasurementUnits.POINTS;
+ app.scriptPreferences.userInteractionLevel=UserInteractionLevels.NEVER_INTERACT;return CFG;}
+function openDoc(path){var f=File(path);for(var i=0;i<app.documents.length;i++){try{if(app.documents[i].fullName.fsName==f.fsName)return app.documents[i];}catch(e){}}
+ var d=app.open(f,false);if(!d.saved)d.save(f);return d;}
+function workDoc(){var p=String(CFG.work).replace(/\\/g,'/');if(p.indexOf('/output/')<0&&p.indexOf('/work/')<0)throw Error('cfg.work must be a copy under output/ or work/');
+ DOCX=openDoc(CFG.work);return DOCX;}
+function mainStory(doc){var st=null,mx=0;for(var i=0;i<doc.stories.length;i++)if(doc.stories[i].length>mx){mx=doc.stories[i].length;st=doc.stories[i];}return st;}
+function swName(c){try{return c.name}catch(e){return '?'}}
+// cell text: .contents is '' for overset cells - always use texts[0]
+function cellText(C){return C.texts[0].contents;}
+function isBanner(p){if(!p.tables.length)return false;var C=p.tables[0].cells;return C.length==2&&cellText(C[0])==CFG.bannerWord;}
+function bannerNo(p){return Number(cellText(p.tables[0].cells[1]));}
+function chapterStart(ps,n){for(var i=0;i<ps.length;i++)if(isBanner(ps[i])&&bannerNo(ps[i])==n){if(i>0&&ps[i-1].contents.replace(/[\r\s]/g,'')==='')return i-1;return i;}return -1;}
+function pageName(t){try{return t.parentTextFrames[0].parentPage.name}catch(e){return 'ovs'}}
+function pageOff(t){try{return t.parentTextFrames[0].parentPage.documentOffset}catch(e){return -1}}
+function norm(s){return s.replace(/[\s\u00A0\u2028\uFFFC\u0016\u200B\u2022]/g,'');}
+function allCellText(st){var s='',ps=st.paragraphs.everyItem().getElements();for(var i=0;i<ps.length;i++)for(var k=0;k<ps[i].tables.length;k++){var C=ps[i].tables[k].cells.everyItem().getElements();for(var q=0;q<C.length;q++)s+=cellText(C[q])+'|';}return s;}

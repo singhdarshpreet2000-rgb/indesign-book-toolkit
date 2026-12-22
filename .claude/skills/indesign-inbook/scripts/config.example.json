@@ -1,0 +1,24 @@
+{
+  "work": "/abs/path/output/<job>/book_work.indd",
+  "reference": "/abs/path/work/<job>/sample_copy.indd",
+  "outDir": "/abs/path/work/<job>",
+  "bannerWord": "CHAPTER",
+  "chapters": [15, 16],
+  "styles": {"body": "Body Text", "list": "Indent", "listSmall": "Indent 9.5", "table": "Table",
+             "h1": "Subhead-1", "h2": "Subhead-2", "title": "Chapter head", "number": "Chapter no"},
+  "fonts": {"body": "Times New Roman", "heading": "Calibri", "bullet": "Calibri"},
+  "sizes": {"body": 11, "table": 9.5, "objectives": 10.5},
+  "swatches": {"text": "Black", "reverse": "Paper", "shade": "Grey"},
+  "patterns": {
+    "rawTitle": "^Chapter {N}: ",
+    "chapterEnd": "^(Unit [IVX]+:|Unit-[IVX]+\\n|Chapter \\d+: )",
+    "objectivesStart": "^After studying",
+    "boxStart": "^Box\\s",
+    "figureCaption": "^(Figure|Fig\\.?)\\s*(\\d+\\.\\d+)\\s*[:.]?\\s*",
+    "ocrCaption": "FIGURE\\s*{NUM}",
+    "sections": {"review": "Review Questions", "key": "Key Terms", "refs": "Suggested Reading|References|Further Reading"}
+  },
+  "tables": {"width": 359, "stroke": 0.75, "insetTB": 6, "insetLR": 4, "headerRows": true, "objectivesSpaceAfter": -4},
+  "text": {"titleBreakOver": 32, "bulletSpaceAfter": 2, "openerBlankLine": true, "headingKeepWithNext": 2},
+  "figures": {"maxLandscapeW": 370, "maxPortraitW": 360, "maxH": 500, "minFracPortrait": 0.6, "minFracLandscape": 0.68, "stroke": 0}
+}
